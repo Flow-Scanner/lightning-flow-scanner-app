@@ -2,9 +2,9 @@
   "packageDirectories": [
     {
       "package": "flow-scanner",
-      "versionName": "v3.7",
-      "versionNumber": "3.7.0.NEXT",
-      "versionDescription": "Rebuilds the bundled scanner engine on core 6.20.0. Platform-event flows are no longer flagged for a missing trigger order, and the seven beta rules now run by default.",
+      "versionName": "v3.8",
+      "versionNumber": "3.8.0.NEXT",
+      "versionDescription": "Rebuilds the bundled scanner engine on core 6.20.1. A Get Records element with a single output assignment no longer crashes the missing null handler.",
       "ancestorVersion": "HIGHEST"
     }
   ],
@@ -19,6 +19,7 @@
     "flow-scanner@3.4.0-1": "04tgK000000GVmDQAW",
     "flow-scanner@3.5.0-1": "04tgK000000IRjJQAW",
     "flow-scanner@3.6.0-1": "04tgK000000J269QAC",
-    "flow-scanner@3.7.0-1": "04tgK000000YGbpQAG"
+    "flow-scanner@3.7.0-1": "04tgK000000YGbpQAG",
+    "flow-scanner@3.8.0-1": "04tgK000000lTxpQAE"
   }
 }
